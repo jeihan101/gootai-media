@@ -1,0 +1,10 @@
+{
+  "latestVersion": "2.2.0",
+  "build": 26,
+  "platform": "macOS",
+  "channel": "preview",
+  "downloadURL": "https://github.com/jeihan101/gootai-media/releases/download/prodarkroom-macos-v2.2.0/ProDarkroom-2.2.0-macOS-universal.zip",
+  "sha256": "8b89b9ebf19873507a30b519a8249dad2014e9a5199289c3ec84afb7088e1537",
+  "minimumSystemVersion": "13.0",
+  "notarized": true
+}
